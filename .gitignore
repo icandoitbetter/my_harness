@@ -1,0 +1,1 @@
+Nothing needs to be ignored based on the provided file changes. The only added file is `linux_sandbox.py`, which appears to be a source code file and should not be ignored. There are no build artifacts, dependencies, temporary files, or other items that require gitignore rules.
